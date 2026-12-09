@@ -1,0 +1,25 @@
+# Wiki Técnica — PROMPTUARIO
+
+Índice técnico desta wiki:
+
+- [Home](Home)
+- [Visão Geral](Visao-Geral)
+- [Arquitetura](Arquitetura)
+- [Tecnologias](Tecnologias)
+- [Estrutura do Repositório](Estrutura-Repositorio)
+- [APIs](apis)
+- [Banco de Dados](banco-de-dados)
+- [Autenticação](autenticacao)
+- [Eventos](eventos-mensageria)
+- [Configuração](configuracao)
+- [Docker](docker)
+- [Execução Local](Executando-Localmente)
+- [Testes](testes)
+- [Observabilidade](observabilidade)
+- [Segurança](seguranca)
+- [Operação](operacao)
+- [Troubleshooting](troubleshooting)
+- [Migrações](migracoes)
+- [Convenções](conventions)
+- [Pontos Não Confirmados](Pontos-Nao-Confirmados)
+- [Glossário](Glossario)
